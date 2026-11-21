@@ -1,0 +1,18 @@
+
+! RESOUT = 1
+ma1.cma2.cx->hkick = -1.805130e-05; 	! 1
+ma2.cma2.cx->hkick = 3.062920e-05; 	! 1
+ma3.cma2.cx->hkick = -8.021807e-05; 	! 1
+ma4.cma2.cx->hkick = 1.718028e-04; 	! 1
+ma5.cma2.cx->hkick = 6.584945e-05; 	! 1
+ma6.cma2.cx->hkick = 1.193203e-04; 	! 1
+ma7.cma2.cx->hkick = 1.388721e-04; 	! 1
+ma8.cma2.cx->hkick = 1.075541e-04; 	! 1
+ma9.cma2.cx->hkick = 5.270232e-05; 	! 1
+ma10.cma2.cx->hkick = 3.610690e-05; 	! 1
+ma11.cma2.cx->hkick = -1.414324e-05; 	! 1
+ma12.cma2.cx->hkick = 2.954567e-05; 	! 1
+ma13.cma2.cx->hkick = -6.661597e-05; 	! 1
+ma14.cma2.cx->hkick = 1.053881e-04; 	! 1
+ma15.cma2.cx->hkick = -1.310635e-04; 	! 1
+ma16.cma2.cx->hkick = 4.205491e-07; 	! 1

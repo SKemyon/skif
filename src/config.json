@@ -1,0 +1,182 @@
+{
+  "constants": {
+    "orbit_units": "mm",
+    "current_units": "A",
+    "rf_units": "Hz",
+    "energy": 3,
+    "alpha": 1,
+    "rf_frequency": 1
+  },
+  "time_change": "time_change",
+  "set_value": "set_value",
+  "bpm": {
+    "MS1.PKI2": {
+      "orbit_h": "MS1_PKI2:orbit_h",
+      "orbit_v": "MS1_PKI2:orbit_v",
+      "orbit_curr": "MS1_PKI2:orbit_curr",
+      "turns_h": "MS1_PKI2:turns_h",
+      "turns_v": "MS1_PKI2:turns_v",
+      "turns_curr": "MS1_PKI2:turns_curr"
+    },
+    "MA1.PKA1": {
+      "orbit_h": "MA1_PKA1:orbit_h",
+      "orbit_v": "MA1_PKA1:orbit_v",
+      "orbit_curr": "MA1_PKA1:orbit_curr",
+      "turns_h": "MA1_PKA1:turns_h",
+      "turns_v": "MA1_PKA1:turns_v",
+      "turns_curr": "MA1_PKA1:turns_curr"
+    },
+    "MA1.PKB1": {
+      "orbit_h": "MA1_PKB1:orbit_h",
+      "orbit_v": "MA1_PKB1:orbit_v",
+      "orbit_curr": "MA1_PKB1:orbit_curr",
+      "turns_h": "MA1_PKB1:turns_h",
+      "turns_v": "MA1_PKB1:turns_v",
+      "turns_curr": "MA1_PKB1:turns_curr"
+    },
+    "MA1.PKC1": {
+      "orbit_h": "MA1_PKC1:orbit_h",
+      "orbit_v": "MA1_PKC1:orbit_v",
+      "orbit_curr": "MA1_PKC1:orbit_curr",
+      "turns_h": "MA1_PKC1:turns_h",
+      "turns_v": "MA1_PKC1:turns_v",
+      "turns_curr": "MA1_PKC1:turns_curr"
+    },
+    "MA1.PKD1": {
+      "orbit_h": "MA1_PKD1:orbit_h",
+      "orbit_v": "MA1_PKD1:orbit_v",
+      "orbit_curr": "MA1_PKD1:orbit_curr",
+      "turns_h": "MA1_PKD1:turns_h",
+      "turns_v": "MA1_PKD1:turns_v",
+      "turns_curr": "MA1_PKD1:turns_curr"
+    },
+    "MA1.PKC2": {
+      "orbit_h": "MA1_PKC2:orbit_h",
+      "orbit_v": "MA1_PKC2:orbit_v",
+      "orbit_curr": "MA1_PKC2:orbit_curr",
+      "turns_h": "MA1_PKC2:turns_h",
+      "turns_v": "MA1_PKC2:turns_v",
+      "turns_curr": "MA1_PKC2:turns_curr"
+    },
+    "MA1.PKD2": {
+      "orbit_h": "MA1_PKD2:orbit_h",
+      "orbit_v": "MA1_PKD2:orbit_v",
+      "orbit_curr": "MA1_PKD2:orbit_curr",
+      "turns_h": "MA1_PKD2:turns_h",
+      "turns_v": "MA1_PKD2:turns_v",
+      "turns_curr": "MA1_PKD2:turns_curr"
+    },
+    "MA1.PKE1": {
+      "orbit_h": "MA1_PKE1:orbit_h",
+      "orbit_v": "MA1_PKE1:orbit_v",
+      "orbit_curr": "MA1_PKE1:orbit_curr",
+      "turns_h": "MA1_PKE1:turns_h",
+      "turns_v": "MA1_PKE1:turns_v",
+      "turns_curr": "MA1_PKE1:turns_curr"
+    },
+    "MA1.PKE2": {
+      "orbit_h": "MA1_PKE2:orbit_h",
+      "orbit_v": "MA1_PKE2:orbit_v",
+      "orbit_curr": "MA1_PKE2:orbit_curr",
+      "turns_h": "MA1_PKE2:turns_h",
+      "turns_v": "MA1_PKE2:turns_v",
+      "turns_curr": "MA1_PKE2:turns_curr"
+    },
+    "MA1.PKD3": {
+      "orbit_h": "MA1_PKD3:orbit_h",
+      "orbit_v": "MA1_PKD3:orbit_v",
+      "orbit_curr": "MA1_PKD3:orbit_curr",
+      "turns_h": "MA1_PKD3:turns_h",
+      "turns_v": "MA1_PKD3:turns_v",
+      "turns_curr": "MA1_PKD3:turns_curr"
+    },
+    "MA1.PKC3": {
+      "orbit_h": "MA1_PKC3:orbit_h",
+      "orbit_v": "MA1_PKC3:orbit_v",
+      "orbit_curr": "MA1_PKC3:orbit_curr",
+      "turns_h": "MA1_PKC3:turns_h",
+      "turns_v": "MA1_PKC3:turns_v",
+      "turns_curr": "MA1_PKC3:turns_curr"
+    },
+    "MA1.PKD4": {
+      "orbit_h": "MA1_PKD4:orbit_h",
+      "orbit_v": "MA1_PKD4:orbit_v",
+      "orbit_curr": "MA1_PKD4:orbit_curr",
+      "turns_h": "MA1_PKD4:turns_h",
+      "turns_v": "MA1_PKD4:turns_v",
+      "turns_curr": "MA1_PKD4:turns_curr"
+    },
+    "MA1.PKC4": {
+      "orbit_h": "MA1_PKC4:orbit_h",
+      "orbit_v": "MA1_PKC4:orbit_v",
+      "orbit_curr": "MA1_PKC4:orbit_curr",
+      "turns_h": "MA1_PKC4:turns_h",
+      "turns_v": "MA1_PKC4:turns_v",
+      "turns_curr": "MA1_PKC4:turns_curr"
+    },
+    "MA1.PKB2": {
+      "orbit_h": "MA1_PKB2:orbit_h",
+      "orbit_v": "MA1_PKB2:orbit_v",
+      "orbit_curr": "MA1_PKB2:orbit_curr",
+      "turns_h": "MA1_PKB2:turns_h",
+      "turns_v": "MA1_PKB2:turns_v",
+      "turns_curr": "MA1_PKB2:turns_curr"
+    },
+    "MA1.PKA2": {
+      "orbit_h": "MA1_PKA2:orbit_h",
+      "orbit_v": "MA1_PKA2:orbit_v",
+      "orbit_curr": "MA1_PKA2:orbit_curr",
+      "turns_h": "MA1_PKA2:turns_h",
+      "turns_v": "MA1_PKA2:turns_v",
+      "turns_curr": "MA1_PKA2:turns_curr"
+    }
+  },
+  "hkicker": {
+    "MA1.CMA1.CX": {
+      "set_curr": "MA1_CMA1_CX:set",
+      "meas_curr": "MA1_CMA1_CX:mea",
+      "put_curr": "MA1_CMA1_CX:put",
+      "coeffs": [
+        1
+      ],
+      "max_val": 10,
+      "min_val": -10,
+      "model_name": [
+        "ma1.cma1.cx"
+      ],
+      "step": 0.5
+    }
+  },
+  "vkicker": {
+    "MA1.CMA1.CY": {
+      "set_curr": "MA1_CMA1_CY:set",
+      "meas_curr": "MA1_CMA1_CY:mea",
+      "put_curr": "MA1_CMA1_CY:put",
+      "coeffs": [
+        1
+      ],
+      "max_val": 10,
+      "min_val": -10,
+      "model_name": [
+        "ma1.cma1.cy"
+      ],
+      "step": 0.5
+    }
+  },
+  "quadrupole": {
+    "MA1.QFA1": {
+      "set_curr": "MA1_QFA1:set",
+      "meas_curr": "MA1_QFA1:mea",
+      "put_curr": "MA1_QFA1:put",
+      "coeffs": [
+        1
+      ],
+      "max_val": 10,
+      "min_val": -10,
+      "model_name": [
+        "ma1.qfa1"
+      ],
+      "step": 0.5
+    }
+  }
+}

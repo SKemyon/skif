@@ -1,0 +1,332 @@
+2026-11-19 13:27:28  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:27:28  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:27:30  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:27:30  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:27:30  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:27:30  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:27:32  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:27:32  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:27:35  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:27:35  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:27:39  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:27:39  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:27:39  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:27:39  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:27:42  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:27:42  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:27:42  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:27:42  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:27:44  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:27:44  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:27:46  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:27:46  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:27:51  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:27:51  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:27:51  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:27:51  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:27:53  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:27:53  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:27:53  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:27:53  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:27:56  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:27:56  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:27:58  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:27:58  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:03  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:03  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:03  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:03  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:05  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:28:05  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:28:05  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:05  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:07  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:07  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:10  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:10  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:15  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:15  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:15  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:15  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:17  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:28:17  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:28:17  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:17  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:19  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:19  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:22  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:22  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:26  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:26  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:26  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:26  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:29  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:28:29  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:28:29  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:29  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:31  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:31  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:33  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:33  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:38  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:38  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:38  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:38  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:40  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:28:40  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:28:40  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:40  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:43  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:43  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:45  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:45  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:50  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:50  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:28:50  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:50  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:28:52  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:28:52  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:28:52  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:52  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:28:54  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:54  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:28:57  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:28:57  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:01  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:01  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:01  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:01  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:04  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:29:04  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:29:04  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:04  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:06  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:06  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:08  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:08  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:13  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:13  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:13  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:13  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:15  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:29:15  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:29:15  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:15  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:18  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:18  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:20  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:20  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:25  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:25  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:25  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:25  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:27  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:29:27  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:29:27  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:27  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:29  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:29  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:32  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:32  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:37  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:37  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:37  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:37  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:39  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:29:39  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:29:39  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:39  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:41  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:41  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:44  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:44  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:48  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:48  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:29:48  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:48  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:29:51  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:29:51  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:29:51  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:51  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:29:53  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:53  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:29:55  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:29:55  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:30:00  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:30:00  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:30:00  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:30:00  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:30:02  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:30:02  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:30:02  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:30:02  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:30:05  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:30:05  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:30:07  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:30:07  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:30:12  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:30:12  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:30:12  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:30:12  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:30:14  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:30:14  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:30:14  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:30:14  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:30:16  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:30:16  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:30:19  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:30:19  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:30:23  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:30:23  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:02  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:02  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:05  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:48:05  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:48:05  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:05  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:07  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:07  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:10  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:10  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:14  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:14  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:14  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:14  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:17  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:48:17  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:48:17  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:17  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:19  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:19  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:21  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:21  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:26  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:26  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:26  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:26  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:28  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:48:28  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:48:28  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:28  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:31  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:31  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:33  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:33  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:38  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:38  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:38  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:38  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:40  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:48:40  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:48:40  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:40  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:43  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:43  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:45  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:45  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:50  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:50  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:48:50  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:50  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:48:52  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:48:52  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:48:52  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:52  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:48:54  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:54  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:48:57  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:48:57  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:01  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:01  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:01  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:01  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:04  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:49:04  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:49:04  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:04  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:06  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:06  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:08  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:08  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:13  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:13  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:13  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:13  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:16  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:49:16  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:49:16  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:16  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:18  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:18  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:20  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:20  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:25  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:25  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:25  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:25  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:27  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:49:27  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:49:27  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:27  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:30  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:30  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:32  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:32  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:37  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:37  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:37  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:37  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:39  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:49:39  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:49:39  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:39  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:41  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:41  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:44  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:44  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:48  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:48  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:49:48  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:48  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:49:51  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:49:51  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:49:51  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:51  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:49:53  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:53  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:49:56  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:49:56  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:50:00  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:50:00  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:50:00  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:50:00  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:50:03  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:50:03  DEBUG     control_system  one_kick_meas: kicker_after=1e-05
+2026-11-19 13:50:03  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:50:03  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:50:05  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:50:05  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:50:07  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:50:07  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:50:12  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:50:12  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:50:12  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:50:12  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:50:14  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:50:14  DEBUG     control_system  one_kick_meas: kicker_after=-1e-05
+2026-11-19 13:50:14  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:50:14  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:50:17  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:50:17  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:50:19  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:50:19  INFO      control_system  Quad: MA1_QFA1:set -> 4.39446 (было 4.39436)
+2026-11-19 13:50:24  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:50:24  DEBUG     control_system  one_kick_meas: kicker_in_the_end=0.0
+2026-11-19 13:50:24  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:50:24  DEBUG     control_system  one_kick_meas: kicker_before=0.0
+2026-11-19 13:50:26  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:50:26  DEBUG     control_system  one_kick_meas: kicker_after=0.0
+2026-11-19 13:50:26  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:50:26  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
+2026-11-19 13:50:29  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-19 13:50:29  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
