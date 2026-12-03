@@ -1,6 +1,6 @@
 import numpy as np
 from epics import caput_many, caget_many, caget, caput
-from src.algoritms import avg_proces
+from tetsts.prev_versions.algoritms import avg_proces
 
 import logging
 logger = logging.getLogger(__name__)

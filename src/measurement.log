@@ -330,3 +330,5 @@
 2026-11-19 13:50:26  INFO      control_system  Quad: MA1_QFA1:set -> 4.39456 (было 4.39446)
 2026-11-19 13:50:29  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
 2026-11-19 13:50:29  INFO      control_system  Quad: MA1_QFA1:set -> 4.39436 (было 4.39456)
+2026-11-24 09:20:10  ERROR     control_system  Нет ответа от kick MA1_CMA1_CX:set 
+2026-11-24 09:20:10  ERROR     control_system  Нет ответа от kick MA1_CMA1_CX:set 

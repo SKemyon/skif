@@ -1,9 +1,7 @@
 import locale
 locale.setlocale(locale.LC_ALL, 'C')
 from tetsts.madx_tests import *
-from algoritms import *
-from control_system import *
-import json
+from tetsts.prev_versions.control_system import *
 import matplotlib.pyplot as plt
 
 
@@ -66,11 +64,6 @@ if __name__ == "__main__":
     del madx
     import gc
     gc.collect()
-
-
-import os
-import time
-import numpy as np
 
 #################new функция для нахождения ближайшего бпм
 # if __name__ == "__main__":

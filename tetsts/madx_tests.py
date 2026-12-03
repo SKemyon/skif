@@ -1,9 +1,7 @@
 import locale
 locale.setlocale(locale.LC_ALL, 'C')
 from cpymad.madx import Madx, TwissFailed
-from matplotlib import pyplot as plt
-import numpy as np
-from src.algoritms import *
+from tetsts.prev_versions.algoritms import *
 def zero6(madx):
     for name, elem in madx.elements.items():
         if getattr(elem, "base_type", None) is not None \

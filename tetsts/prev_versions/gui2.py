@@ -36,6 +36,7 @@ from control_system import offset_procc_3points, xy_from_bpm
 
 
 
+
 def setup_logging(log_path="measurement.log"):
     fmt = logging.Formatter(
         "%(asctime)s  %(levelname)-8s  %(name)s  %(message)s",
@@ -258,7 +259,7 @@ class OrbitGUI(QMainWindow):
 
     def _setup_logging(self):
         # 2a. Файл + консоль (глобальные handlers)
-        setup_logging("measurement.log")
+        setup_logging("../../src/measurement.log")
 
 
         self.qt_log = QtLogHandler()
@@ -876,7 +877,7 @@ class OrbitGUI(QMainWindow):
 
 
 def main():
-    setup_logging("measurement.log")
+    setup_logging("../../src/measurement.log")
 
     app = QApplication(sys.argv)
     app.setStyle("Fusion")
